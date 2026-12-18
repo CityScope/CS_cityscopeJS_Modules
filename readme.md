@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Archived project.** CityScope no longer maintains this repository or provides security updates. The code and documentation are here for reference. Review the dependencies before running the code.
+>
+> [Explore other CityScope projects](https://github.com/CityScope)
+
 # CityScopeJS Table Modules
 
 This repo contains a few boilerplate examples for CityScopeJS table-tops in web/browser environment. Modules are designed to work best with [CityScopeJS](https://github.com/CityScope/CS_cityscopeJS) but should accept any cityIO data if properly structured.
